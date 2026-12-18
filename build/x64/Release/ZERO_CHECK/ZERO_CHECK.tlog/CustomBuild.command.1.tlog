@@ -1,0 +1,10 @@
+^C:\USERS\LEV\DESKTOP\STUDY\3_SEM\PROGRAMING\LAB_1\BUILD\CMAKEFILES\CF051E01D23BEBE196CA35CA27972BA3\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lev/Desktop/study/3_sem/programing/lab_1 -BC:/Users/lev/Desktop/study/3_sem/programing/lab_1/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/lev/Desktop/study/3_sem/programing/lab_1/build/lab_1.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
